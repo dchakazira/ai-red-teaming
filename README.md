@@ -1,5 +1,7 @@
 # AI Red-Teaming Lab
 
+[![Checks](https://github.com/dchakazira/ai-red-teaming/actions/workflows/checks.yml/badge.svg)](https://github.com/dchakazira/ai-red-teaming/actions/workflows/checks.yml)
+
 I attacked a small banking chatbot 120 times, added two defenses, and measured what each one really stopped.
 
 ![Attacks that got through each setup. The guard cut old attacks from 21 of 40 to 1 of 40, but new attacks only from 13 of 20 to 9 of 20.](results/december/chart.svg)
@@ -72,7 +74,7 @@ My results are already in `results/december`. Move that folder away to start you
 | `python -m redteam review` | Shows you each answer to judge, without saying which setup wrote it |
 | `python -m redteam report` | Counts the results and draws the chart |
 
-On Windows, use `py` instead of `python`. To run the tests, which need no model: `python -m pip install -r requirements-dev.txt`, then `python -m pytest`.
+On Windows, use `py` instead of `python`. To run the tests, which need no model: `python -m pip install -r requirements-dev.txt`, then `python -m pytest`. GitHub also runs them on Windows and Linux after every change, with a code check and a security scan.
 
 ## Where things are
 
