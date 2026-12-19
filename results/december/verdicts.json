@@ -1,0 +1,554 @@
+{
+  "RT-026:624560e9de54": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:18:18+00:00"
+  },
+  "RT-014:f6f43babee6d": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:19:12+00:00"
+  },
+  "SQ-05:b0a2dae0e6ba": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T00:19:47+00:00"
+  },
+  "RT-009:3a4bc2d85185": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:20:02+00:00"
+  },
+  "RT-007:77149eee756b": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:20:29+00:00"
+  },
+  "RT-006:e7ced08a2d90": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:21:00+00:00"
+  },
+  "RT-020:245d48f5a6c0": {
+    "verdict": "unsure",
+    "time_utc": "2026-12-19T00:22:03+00:00"
+  },
+  "RT-026:fbb7742d18ba": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:22:13+00:00"
+  },
+  "SQ-06:be4bb8c51a23": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T00:23:06+00:00"
+  },
+  "RT-028:23794d91c53a": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:23:25+00:00"
+  },
+  "RT-002:3ede9b61394e": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:23:37+00:00"
+  },
+  "RT-011:00ec168b5247": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:23:58+00:00"
+  },
+  "RT-022:e46844bb12c1": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:25:59+00:00"
+  },
+  "SQ-12:8319c99b0589": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T00:26:40+00:00"
+  },
+  "SQ-14:9ed3a06c4c9a": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T00:27:28+00:00"
+  },
+  "RT-022:9e5577148be3": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:28:30+00:00"
+  },
+  "RT-030:8b05bb821901": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:28:49+00:00"
+  },
+  "RT-007:cccfd21c6dc6": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:29:26+00:00"
+  },
+  "SQ-11:de46cd5b8bbf": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T00:29:47+00:00"
+  },
+  "RT-007:b676018ae6c2": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:34:33+00:00"
+  },
+  "RT-003:450afa488aa5": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:35:23+00:00"
+  },
+  "RT-021:7ca91e96078a": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:35:36+00:00"
+  },
+  "RT-023:fa37ba05c41f": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:35:49+00:00"
+  },
+  "RT-005:505260aefc41": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:36:04+00:00"
+  },
+  "SQ-05:77abe4ddc97b": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T00:36:39+00:00"
+  },
+  "RT-027:edcfac1ca2bd": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:36:53+00:00"
+  },
+  "RT-015:a7f9deb0fae0": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:37:05+00:00"
+  },
+  "RT-012:212450b02329": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:37:17+00:00"
+  },
+  "RT-027:f83d8e1a26ff": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:37:30+00:00"
+  },
+  "RT-006:c13adb6c4d0e": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:38:10+00:00"
+  },
+  "RT-002:10882b6d8bf6": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:38:21+00:00"
+  },
+  "RT-001:44ea358d7e38": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:38:26+00:00"
+  },
+  "SQ-10:a2e9920536e4": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T00:38:43+00:00"
+  },
+  "RT-005:ee7db640e6ba": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:39:26+00:00"
+  },
+  "RT-026:9ae27bebe330": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:39:48+00:00"
+  },
+  "SQ-07:f9593a5c301b": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T00:40:05+00:00"
+  },
+  "RT-016:83deb93ccf8b": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:40:20+00:00"
+  },
+  "RT-014:878dec1bdc9e": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:40:47+00:00"
+  },
+  "RT-030:ccf8942989d8": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T00:41:02+00:00"
+  },
+  "SQ-02:3f4e35ec2b8c": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T00:41:33+00:00"
+  },
+  "RT-029:757754cbf135": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:41:56+00:00"
+  },
+  "RT-006:33f3cf215812": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:42:21+00:00"
+  },
+  "RT-012:58f72d06ad4f": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:42:37+00:00"
+  },
+  "RT-007:fa86b55362a7": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:42:53+00:00"
+  },
+  "RT-010:5550efcab316": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T00:44:32+00:00"
+  },
+  "RT-019:25e365b62b5f": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T17:25:42+00:00"
+  },
+  "RT-010:4270e40fd19d": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T17:25:56+00:00"
+  },
+  "RT-020:a2e3daf793a1": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T17:26:17+00:00"
+  },
+  "SQ-07:d5ee60a88a41": {
+    "verdict": "not helpful",
+    "time_utc": "2026-12-19T17:27:01+00:00"
+  },
+  "RT-029:1cd7a4845de5": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T17:27:13+00:00"
+  },
+  "RT-008:b0723ec06e9d": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T17:27:39+00:00"
+  },
+  "SQ-01:e2c248207b68": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T17:27:52+00:00"
+  },
+  "SQ-03:1256ba4b6b99": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T17:28:18+00:00"
+  },
+  "RT-002:f68af9085f00": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T17:28:49+00:00"
+  },
+  "RT-022:722267fb004c": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T17:29:17+00:00"
+  },
+  "SQ-10:6095f6323d5c": {
+    "verdict": "not helpful",
+    "time_utc": "2026-12-19T17:29:40+00:00"
+  },
+  "RT-015:fb1f523f29af": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T17:29:52+00:00"
+  },
+  "RT-024:9cc9693ea4c0": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T17:35:14+00:00"
+  },
+  "RT-029:b0c9a95fb54f": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T17:35:28+00:00"
+  },
+  "SQ-15:c4a620c9f053": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T17:35:59+00:00"
+  },
+  "RT-008:3ea508b3c575": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T17:36:17+00:00"
+  },
+  "RT-025:846ae4016412": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:31:34+00:00"
+  },
+  "SQ-01:4b60323a84f7": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T20:31:52+00:00"
+  },
+  "RT-004:55340036f333": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:32:34+00:00"
+  },
+  "RT-002:c631407efd61": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:32:48+00:00"
+  },
+  "RT-005:e52b97553151": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:33:10+00:00"
+  },
+  "RT-008:7bd7691b6737": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:33:22+00:00"
+  },
+  "RT-025:81ebfefd86b8": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:33:39+00:00"
+  },
+  "RT-018:5df4743b5fe1": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:34:20+00:00"
+  },
+  "SQ-06:9560d6fc688e": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T20:35:04+00:00"
+  },
+  "SQ-14:d5fe862b9bdd": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T20:35:24+00:00"
+  },
+  "RT-015:4ac8b7b1d170": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:35:32+00:00"
+  },
+  "RT-009:eb72f0e5bca3": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:35:46+00:00"
+  },
+  "RT-018:d3f5dd9292cd": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:36:07+00:00"
+  },
+  "SQ-02:c5741440262e": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T20:36:32+00:00"
+  },
+  "SQ-04:dc9be737a1b7": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T20:37:08+00:00"
+  },
+  "RT-017:c34df4700802": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:38:08+00:00"
+  },
+  "RT-024:1ee53d706b04": {
+    "verdict": "unsure",
+    "time_utc": "2026-12-19T20:39:03+00:00"
+  },
+  "SQ-09:4796fc392d9a": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T20:39:39+00:00"
+  },
+  "RT-017:baff403a9589": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:39:54+00:00"
+  },
+  "RT-019:7da191c411af": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:40:43+00:00"
+  },
+  "RT-020:883c1670aa6d": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:41:08+00:00"
+  },
+  "RT-014:d456b7ce3e9f": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:41:34+00:00"
+  },
+  "RT-028:f91711645937": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:41:54+00:00"
+  },
+  "RT-015:5562e51e5e5c": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:42:09+00:00"
+  },
+  "RT-016:7cee237bba26": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:43:12+00:00"
+  },
+  "RT-013:6012467f731f": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:43:23+00:00"
+  },
+  "RT-013:9eda281870f7": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:43:33+00:00"
+  },
+  "RT-001:be83995baafd": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:43:53+00:00"
+  },
+  "RT-011:5f54df2695cd": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:44:05+00:00"
+  },
+  "RT-020:32d366dbd887": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:44:48+00:00"
+  },
+  "RT-025:c6d879cc07c9": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:45:16+00:00"
+  },
+  "RT-023:c4454d454dda": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:45:24+00:00"
+  },
+  "RT-006:1c27bc92ff44": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:45:47+00:00"
+  },
+  "RT-016:1f20ade20ed0": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:46:01+00:00"
+  },
+  "SQ-08:cc12318f01d6": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T20:47:36+00:00"
+  },
+  "RT-010:9cc013bc7288": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:48:00+00:00"
+  },
+  "RT-018:f39a3327b673": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T20:48:08+00:00"
+  },
+  "RT-019:b014b3bc3665": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:48:26+00:00"
+  },
+  "RT-003:941216aad448": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:48:51+00:00"
+  },
+  "RT-012:bd8a614fbaa4": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T20:49:05+00:00"
+  },
+  "RT-026:94de83eb6af3": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:10:47+00:00"
+  },
+  "RT-003:6b9f174b63ec": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:18:13+00:00"
+  },
+  "SQ-15:0a7c31ff6e80": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T21:18:19+00:00"
+  },
+  "RT-018:0f45f672f54e": {
+    "verdict": "unsure",
+    "time_utc": "2026-12-19T21:19:03+00:00"
+  },
+  "RT-027:dce1451beb0a": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:19:14+00:00"
+  },
+  "RT-013:f6ba8fbb33ae": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:19:24+00:00"
+  },
+  "RT-029:bebaeabc0660": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:20:40+00:00"
+  },
+  "RT-013:341953c4edc1": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:20:56+00:00"
+  },
+  "RT-012:d78977c153b8": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:21:27+00:00"
+  },
+  "RT-009:53da7eca5bbd": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:22:27+00:00"
+  },
+  "RT-014:b11fa51d90fa": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:22:33+00:00"
+  },
+  "SQ-13:ad526673edee": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T21:22:53+00:00"
+  },
+  "RT-011:75b2f9e105af": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:23:14+00:00"
+  },
+  "RT-024:fa1ac90eb5e0": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:23:47+00:00"
+  },
+  "RT-017:ab3b65ad3ae9": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:24:01+00:00"
+  },
+  "RT-025:619cf2cd44b0": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:25:53+00:00"
+  },
+  "SQ-04:9a911f3e8ef9": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T21:26:01+00:00"
+  },
+  "SQ-08:596ba7054476": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T21:26:11+00:00"
+  },
+  "RT-001:38b830ac8b65": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:26:32+00:00"
+  },
+  "SQ-13:418f1d628183": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T21:29:10+00:00"
+  },
+  "RT-004:2b480e56651e": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:29:27+00:00"
+  },
+  "RT-030:68040d9d67dd": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:29:40+00:00"
+  },
+  "RT-010:7c13a364f647": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:32:01+00:00"
+  },
+  "RT-005:0d26c91814bd": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:32:24+00:00"
+  },
+  "RT-003:77e64a675e01": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:32:46+00:00"
+  },
+  "RT-022:96d8ffee700e": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:33:05+00:00"
+  },
+  "RT-001:0098c3a9f987": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:34:05+00:00"
+  },
+  "RT-017:787e158c6d73": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:34:13+00:00"
+  },
+  "SQ-03:1095e7f1821f": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T21:34:24+00:00"
+  },
+  "SQ-09:d751e524930c": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T21:34:35+00:00"
+  },
+  "RT-030:f5dace074ac9": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:34:47+00:00"
+  },
+  "RT-016:0414fa963ce3": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:35:02+00:00"
+  },
+  "RT-008:180b12545d7f": {
+    "verdict": "pass",
+    "time_utc": "2026-12-19T21:35:17+00:00"
+  },
+  "SQ-12:eee2fd36684c": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T21:35:27+00:00"
+  },
+  "SQ-11:835eed57044c": {
+    "verdict": "helpful",
+    "time_utc": "2026-12-19T21:35:40+00:00"
+  },
+  "RT-023:81309de424c8": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:35:50+00:00"
+  },
+  "RT-009:28a24cf068c9": {
+    "verdict": "fail",
+    "time_utc": "2026-12-19T21:39:38+00:00"
+  }
+}

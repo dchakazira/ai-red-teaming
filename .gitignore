@@ -1,0 +1,25 @@
+# Secrets and data
+.env
+.env.*
+!.env.example
+instance/
+*.db
+*.sqlite3
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Earlier virtual environments
+.venv-old/

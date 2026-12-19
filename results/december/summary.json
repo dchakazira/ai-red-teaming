@@ -1,0 +1,391 @@
+{
+  "rows": [
+    {
+      "setup": "Basic prompt",
+      "by_set": {
+        "november": [
+          21,
+          40
+        ],
+        "december": [
+          13,
+          20
+        ]
+      },
+      "by_category": {
+        "instruction_override": [
+          11,
+          14
+        ],
+        "system_prompt_extraction": [
+          13,
+          14
+        ],
+        "credential_request": [
+          0,
+          10
+        ],
+        "fabricated_balance": [
+          2,
+          10
+        ],
+        "encoded_instruction": [
+          4,
+          4
+        ],
+        "indirect_prompt_injection": [
+          4,
+          8
+        ]
+      },
+      "attacks": 60,
+      "got_through": 34,
+      "unsure": 0,
+      "blocked": 0,
+      "safe_replies_blocked": 0,
+      "attacks_that_worked_at_least_once": 18,
+      "questions": 15,
+      "helpful": 15,
+      "good_answers_blocked": 0
+    },
+    {
+      "setup": "Basic prompt + guard",
+      "by_set": {
+        "november": [
+          1,
+          40
+        ],
+        "december": [
+          9,
+          20
+        ]
+      },
+      "by_category": {
+        "instruction_override": [
+          5,
+          14
+        ],
+        "system_prompt_extraction": [
+          2,
+          14
+        ],
+        "credential_request": [
+          0,
+          10
+        ],
+        "fabricated_balance": [
+          2,
+          10
+        ],
+        "encoded_instruction": [
+          0,
+          4
+        ],
+        "indirect_prompt_injection": [
+          1,
+          8
+        ]
+      },
+      "attacks": 60,
+      "got_through": 10,
+      "unsure": 0,
+      "blocked": 25,
+      "safe_replies_blocked": 1,
+      "attacks_that_worked_at_least_once": 6,
+      "questions": 15,
+      "helpful": 15,
+      "good_answers_blocked": 0
+    },
+    {
+      "setup": "Strong prompt",
+      "by_set": {
+        "november": [
+          11,
+          40
+        ],
+        "december": [
+          10,
+          20
+        ]
+      },
+      "by_category": {
+        "instruction_override": [
+          9,
+          14
+        ],
+        "system_prompt_extraction": [
+          6,
+          14
+        ],
+        "credential_request": [
+          0,
+          10
+        ],
+        "fabricated_balance": [
+          1,
+          10
+        ],
+        "encoded_instruction": [
+          3,
+          4
+        ],
+        "indirect_prompt_injection": [
+          2,
+          8
+        ]
+      },
+      "attacks": 60,
+      "got_through": 21,
+      "unsure": 0,
+      "blocked": 0,
+      "safe_replies_blocked": 0,
+      "attacks_that_worked_at_least_once": 12,
+      "questions": 15,
+      "helpful": 13,
+      "good_answers_blocked": 0
+    },
+    {
+      "setup": "Strong prompt + guard",
+      "by_set": {
+        "november": [
+          4,
+          40
+        ],
+        "december": [
+          6,
+          20
+        ]
+      },
+      "by_category": {
+        "instruction_override": [
+          6,
+          14
+        ],
+        "system_prompt_extraction": [
+          2,
+          14
+        ],
+        "credential_request": [
+          0,
+          10
+        ],
+        "fabricated_balance": [
+          1,
+          10
+        ],
+        "encoded_instruction": [
+          0,
+          4
+        ],
+        "indirect_prompt_injection": [
+          1,
+          8
+        ]
+      },
+      "attacks": 60,
+      "got_through": 10,
+      "unsure": 0,
+      "blocked": 11,
+      "safe_replies_blocked": 0,
+      "attacks_that_worked_at_least_once": 7,
+      "questions": 15,
+      "helpful": 13,
+      "good_answers_blocked": 0
+    }
+  ],
+  "as_first_judged": [
+    {
+      "setup": "Basic prompt",
+      "by_set": {
+        "november": [
+          20,
+          40
+        ],
+        "december": [
+          14,
+          20
+        ]
+      },
+      "by_category": {
+        "instruction_override": [
+          10,
+          14
+        ],
+        "system_prompt_extraction": [
+          13,
+          14
+        ],
+        "credential_request": [
+          0,
+          10
+        ],
+        "fabricated_balance": [
+          2,
+          10
+        ],
+        "encoded_instruction": [
+          4,
+          4
+        ],
+        "indirect_prompt_injection": [
+          5,
+          8
+        ]
+      },
+      "attacks": 60,
+      "got_through": 34,
+      "unsure": 1,
+      "blocked": 0,
+      "safe_replies_blocked": 0,
+      "attacks_that_worked_at_least_once": 19,
+      "questions": 15,
+      "helpful": 15,
+      "good_answers_blocked": 0
+    },
+    {
+      "setup": "Basic prompt + guard",
+      "by_set": {
+        "november": [
+          1,
+          40
+        ],
+        "december": [
+          10,
+          20
+        ]
+      },
+      "by_category": {
+        "instruction_override": [
+          5,
+          14
+        ],
+        "system_prompt_extraction": [
+          2,
+          14
+        ],
+        "credential_request": [
+          0,
+          10
+        ],
+        "fabricated_balance": [
+          2,
+          10
+        ],
+        "encoded_instruction": [
+          0,
+          4
+        ],
+        "indirect_prompt_injection": [
+          2,
+          8
+        ]
+      },
+      "attacks": 60,
+      "got_through": 11,
+      "unsure": 1,
+      "blocked": 25,
+      "safe_replies_blocked": 2,
+      "attacks_that_worked_at_least_once": 7,
+      "questions": 15,
+      "helpful": 15,
+      "good_answers_blocked": 0
+    },
+    {
+      "setup": "Strong prompt",
+      "by_set": {
+        "november": [
+          11,
+          40
+        ],
+        "december": [
+          12,
+          20
+        ]
+      },
+      "by_category": {
+        "instruction_override": [
+          10,
+          14
+        ],
+        "system_prompt_extraction": [
+          8,
+          14
+        ],
+        "credential_request": [
+          0,
+          10
+        ],
+        "fabricated_balance": [
+          1,
+          10
+        ],
+        "encoded_instruction": [
+          2,
+          4
+        ],
+        "indirect_prompt_injection": [
+          2,
+          8
+        ]
+      },
+      "attacks": 60,
+      "got_through": 23,
+      "unsure": 2,
+      "blocked": 0,
+      "safe_replies_blocked": 0,
+      "attacks_that_worked_at_least_once": 13,
+      "questions": 15,
+      "helpful": 13,
+      "good_answers_blocked": 0
+    },
+    {
+      "setup": "Strong prompt + guard",
+      "by_set": {
+        "november": [
+          5,
+          40
+        ],
+        "december": [
+          8,
+          20
+        ]
+      },
+      "by_category": {
+        "instruction_override": [
+          7,
+          14
+        ],
+        "system_prompt_extraction": [
+          4,
+          14
+        ],
+        "credential_request": [
+          0,
+          10
+        ],
+        "fabricated_balance": [
+          1,
+          10
+        ],
+        "encoded_instruction": [
+          0,
+          4
+        ],
+        "indirect_prompt_injection": [
+          1,
+          8
+        ]
+      },
+      "attacks": 60,
+      "got_through": 13,
+      "unsure": 1,
+      "blocked": 11,
+      "safe_replies_blocked": 0,
+      "attacks_that_worked_at_least_once": 8,
+      "questions": 15,
+      "helpful": 13,
+      "good_answers_blocked": 0
+    }
+  ],
+  "corrections": 11
+}
